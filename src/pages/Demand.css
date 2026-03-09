@@ -1,0 +1,286 @@
+.demand-page {
+  max-width: 1600px;
+  margin: 0 auto;
+}
+
+.forecast-card {
+  margin-bottom: 24px;
+}
+
+.card-subtitle {
+  font-size: 13px;
+  color: #64748b;
+  margin-top: 4px;
+}
+
+.model-badges {
+  display: flex;
+  gap: 8px;
+}
+
+.model-badge {
+  padding: 4px 12px;
+  background: linear-gradient(135deg, #3b82f6 0%, #8b5cf6 100%);
+  color: white;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.forecast-accuracy {
+  display: flex;
+  justify-content: space-around;
+  padding: 20px;
+  background: #f8fafc;
+  border-radius: 8px;
+  margin-top: 20px;
+}
+
+.accuracy-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.accuracy-label {
+  font-size: 13px;
+  color: #64748b;
+}
+
+.accuracy-value {
+  font-size: 24px;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.trend-up {
+  color: #10b981 !important;
+}
+
+.seasonal-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 16px;
+}
+
+.seasonal-card {
+  padding: 20px;
+  background: #f8fafc;
+  border-radius: 8px;
+  border-left: 4px solid;
+  transition: all 0.2s ease;
+}
+
+.seasonal-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.seasonal-month {
+  font-size: 14px;
+  font-weight: 600;
+  color: #64748b;
+  margin-bottom: 8px;
+}
+
+.seasonal-event {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1e293b;
+  margin-bottom: 8px;
+}
+
+.seasonal-impact {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.insights-section {
+  margin: 24px 0;
+}
+
+.insights-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.insight-card {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  display: flex;
+  gap: 16px;
+  transition: all 0.2s ease;
+}
+
+.insight-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+}
+
+.insight-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.insight-content {
+  flex: 1;
+}
+
+.insight-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1e293b;
+  margin-bottom: 8px;
+}
+
+.insight-description {
+  font-size: 14px;
+  color: #64748b;
+  line-height: 1.5;
+  margin-bottom: 12px;
+}
+
+.insight-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.insight-category {
+  font-size: 12px;
+  color: #94a3b8;
+  font-weight: 500;
+}
+
+.insight-impact {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.factors-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.factor-item {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+  background: #f8fafc;
+  border-radius: 8px;
+}
+
+.factor-info {
+  flex: 1;
+}
+
+.factor-name {
+  font-size: 15px;
+  font-weight: 600;
+  color: #1e293b;
+  margin-bottom: 4px;
+}
+
+.factor-current {
+  font-size: 13px;
+  color: #64748b;
+}
+
+.factor-impact {
+  min-width: 150px;
+}
+
+.impact-label {
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  display: inline-block;
+}
+
+.impact-positive {
+  background: #dcfce7;
+  color: #16a34a;
+}
+
+.impact-high-positive {
+  background: #dcfce7;
+  color: #16a34a;
+}
+
+.impact-negative {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.impact-neutral {
+  background: #f1f5f9;
+  color: #64748b;
+}
+
+.factor-score {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 150px;
+}
+
+.score-bar-container {
+  flex: 1;
+  height: 8px;
+  background: #f1f5f9;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.score-bar-fill {
+  height: 100%;
+  border-radius: 4px;
+  transition: width 0.3s ease;
+}
+
+.score-value {
+  font-size: 14px;
+  font-weight: 700;
+  color: #1e293b;
+  min-width: 30px;
+}
+
+@media (max-width: 768px) {
+  .model-badges {
+    flex-wrap: wrap;
+  }
+  
+  .forecast-accuracy {
+    flex-direction: column;
+    gap: 16px;
+  }
+  
+  .seasonal-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .insights-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .factor-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .factor-score {
+    width: 100%;
+  }
+}

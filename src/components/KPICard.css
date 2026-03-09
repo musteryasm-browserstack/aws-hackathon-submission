@@ -1,0 +1,70 @@
+.kpi-card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  border-left: 4px solid;
+}
+
+.kpi-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+}
+
+.kpi-blue { border-left-color: #3b82f6; }
+.kpi-green { border-left-color: #10b981; }
+.kpi-orange { border-left-color: #f59e0b; }
+.kpi-red { border-left-color: #ef4444; }
+.kpi-purple { border-left-color: #8b5cf6; }
+.kpi-cyan { border-left-color: #06b6d4; }
+
+.kpi-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 12px;
+}
+
+.kpi-title {
+  font-size: 14px;
+  color: #64748b;
+  font-weight: 500;
+}
+
+.kpi-icon {
+  color: #94a3b8;
+}
+
+.kpi-blue .kpi-icon { color: #3b82f6; }
+.kpi-green .kpi-icon { color: #10b981; }
+.kpi-orange .kpi-icon { color: #f59e0b; }
+.kpi-red .kpi-icon { color: #ef4444; }
+.kpi-purple .kpi-icon { color: #8b5cf6; }
+.kpi-cyan .kpi-icon { color: #06b6d4; }
+
+.kpi-value {
+  font-size: 32px;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 8px;
+}
+
+.kpi-trend {
+  font-size: 13px;
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.kpi-trend.up {
+  color: #10b981;
+}
+
+.kpi-trend.down {
+  color: #ef4444;
+}
+
+.trend-label {
+  color: #64748b;
+}
